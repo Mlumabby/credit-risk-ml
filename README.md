@@ -4,6 +4,9 @@ Proyecto end-to-end de **analisis predictivo y preventivo** aplicado a riesgo cr
 predice que clientes de tarjeta de credito van a caer en default el proximo mes, y define
 una politica de contacto preventivo restringida por la capacidad real del equipo de riesgo.
 
+<img width="1904" height="906" alt="risk-ml" src="https://github.com/user-attachments/assets/e5f63001-40d2-4668-a9c8-d80ef7fda025" />
+
+
 Dataset: [Default of Credit Card Clients](https://archive.ics.uci.edu/dataset/350) (UCI, 30,000 clientes de tarjeta de credito).
 
 ## Que resuelve
